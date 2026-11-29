@@ -1,8 +1,222 @@
 :root {
-    --azul: #1B4EA6;
+    --azul-principal: #1B4EA6;
+    --blanco: #F3F6FF;
+    --azul-oscuro-hover: #143880;
+    --borde-linea: rgba(255, 255, 255, 0.85);
+    --font-firma: 'Ingrid Darling', sans-serif;
+    --font-principal: 'Inter', sans-serif;
 }
 
 body {
-    background-color: var(--azul);
-    color: #F3F6FF;
+    background-color: var(--azul-principal);
+    color: var(--blanco);
+    font-family: var(--font-principal);
+    margin: 0;
+}
+
+.navbar {
+    border-bottom: 1px solid var(--borde-linea);
+}
+
+.firma-marca {
+    font-family: var(--font-firma);
+    font-size: clamp(2.1rem, 3.5vw, 3rem);
+    line-height: 1.05;
+    padding-top: 0.15rem;
+    padding-bottom: 0.15rem;
+}
+
+.nav-link {
+    font-size: 0.85rem;
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--blanco);
+}
+
+.nav-link:hover,
+.nav-link:focus {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.encabezado {
+    overflow: hidden;
+}
+
+.titulo-principal {
+    font-size: clamp(1.6rem, 2.8vw, 2.35rem);
+    line-height: 1.2;
+}
+
+.subtitulo-rol {
+    font-size: clamp(1.5rem, 2.7vw, 2.25rem);
+    line-height: 1.2;
+}
+
+.hero-contenido-principal {
+    max-width: 860px;
+    margin: 0 auto;
+}
+
+.contenedor-animacion-avatar {
+    position: relative;
+    max-width: 320px;
+    width: 100%;
+    z-index: 1;
+}
+
+.contenedor-animacion-avatar::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 85%;
+    height: 85%;
+    background: radial-gradient(circle, rgba(255,255,255,0.12) 0%, rgba(255,255,255,0) 70%);
+    z-index: -1;
+}
+
+.animada-avatar {
+    display: block;
+    width: 100%;
+    height: auto;
+    animation: floatAnimation 4s ease-in-out infinite;
+}
+
+@keyframes floatAnimation {
+    0%, 100% {
+        transform: translateY(0) scale(1);
+    }
+    50% {
+        transform: translateY(-8px) scale(1.02);
+    }
+}
+
+.btn-conoceme {
+    background-color: var(--blanco);
+    color: var(--azul-principal);
+    font-size: clamp(1.2rem, 2vw, 1.6rem);
+    padding: 0.55rem 3.5rem;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    display: inline-block;
+}
+
+.btn-conoceme:hover,
+.btn-conoceme:focus {
+    background-color: #ffffff;
+    color: var(--azul-oscuro-hover);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.presentacion {
+    border-top: 3px solid var(--borde-linea);
+    text-align: center;
+}
+
+.titulo-presentacion {
+    color: var(--blanco);
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    letter-spacing: 0.04em;
+    text-align: center;
+}
+
+.parrafo-presentacion {
+    max-width: 820px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    font-size: clamp(1.02rem, 1.5vw, 1.18rem);
+    line-height: 1.85;
+    font-weight: 400;
+    color: var(--blanco);
+}
+
+.seccion-proyectos {
+    border-top: 1px solid var(--borde-linea);
+}
+
+.titulo-proyectos {
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    letter-spacing: 0.04em;
+    color: var(--blanco);
+}
+
+.carrusel-proyectos {
+    max-width: 720px;
+    padding-left: 3.2rem;
+    padding-right: 3.2rem;
+}
+
+.diapositiva-proyecto {
+    background-color: var(--blanco);
+    max-width: 520px;
+    width: 100%;
+    padding: 1rem 1rem 1.15rem;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+}
+
+.imagen-proyecto {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    background-color: var(--blanco);
+    border: 3px solid #555b64;
+    overflow: hidden;
+}
+
+.enlaces-proyecto {
+    margin-top: 0.9rem;
+}
+
+.icono-accion-proyecto {
+    color: var(--azul-principal);
+    font-size: 1.55rem;
+    line-height: 1;
+    text-decoration: none;
+    transition: transform 0.18s ease, color 0.18s ease;
+}
+
+.icono-accion-proyecto:hover,
+.icono-accion-proyecto:focus {
+    color: var(--azul-oscuro-hover);
+    transform: translateY(-2px);
+}
+
+.control-proyecto {
+    width: 2.5rem;
+    opacity: 0.78;
+}
+
+.control-proyecto:hover,
+.control-proyecto:focus {
+    opacity: 1;
+}
+
+.control-proyecto i {
+    font-size: 2rem;
+    color: #8f96a0;
+    transition: color 0.18s ease, transform 0.18s ease;
+}
+
+.control-proyecto:hover i {
+    color: #ffffff;
+}
+
+@media (max-width: 575.98px) {
+    .carrusel-proyectos {
+        padding-left: 2.3rem;
+        padding-right: 2.3rem;
+    }
+
+    .control-proyecto {
+        width: 1.9rem;
+    }
+
+    .control-proyecto i {
+        font-size: 1.5rem;
+    }
 }

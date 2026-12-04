@@ -37,6 +37,7 @@
             </div>
         </div>
     </nav>
+
     <header id="inicio" class="encabezado text-white py-5">
         <div class="container">
             <div class="hero-contenido-principal">
@@ -61,73 +62,56 @@
             </div>
         </div>
     </header>
+
     <main>
-        <section id="acerca" class="presentacion text-center">
-            <div class="container py-5">
-                <div class="row justify-content-center">
-                    <div class="col-12 col-lg-10 col-xl-9 d-flex flex-column align-items-center">
-                        <h2 class="titulo-presentacion fw-bold mb-4">¿QUIÉN SOY?</h2>
-                        <p class="parrafo-presentacion mb-0">
-                            Soy Jhonatan Reyes, un Desarrollador Jr Full Stack en formación y crecimiento constante,
-                            enfocado en construir soluciones web claras, funcionales y bien estructuradas tanto en el
-                            frontend como en el backend. En mis proyectos y prácticas he trabajado con JavaScript, Java,
-                            HTML, CSS, Bootstrap y SpringBoot para desarrollar interfaces responsivas y lógica de
-                            aplicación, apoyándome en SQL para el manejo de bases de datos relacionales, Git y GitHub
-                            para el control de versiones y el trabajo colaborativo, y la metodología SCRUM para
-                            organizar entregas de forma ágil. Me distingo por mi comunicación efectiva, disposición para
-                            aprender, alto nivel de adaptabilidad, atención al detalle y escucha activa, cualidades que
-                            me permiten integrarme con facilidad a nuevos equipos y asumir retos técnicos con
-                            compromiso.
-                        </p>
-                    </div>
+        <section id="acerca" class="presentacion py-5">
+            <div class="container py-3">
+                <h2 class="titulo-presentacion text-center fw-bold mb-3">¿QUIÉN SOY?</h2>
+
+                <div class="contenido-presentacion mx-auto text-center">
+                    <p class="rol-destacado mb-3">Desarrollador Jr Full Stack en formación</p>
+
+                    <p class="descripcion-principal mb-3">
+                        Soy <strong>Jhonatan Reyes</strong> y construyo soluciones web funcionales tanto en frontend
+                        como en backend con <strong>JavaScript, Java, HTML, CSS, Bootstrap, SpringBoot y SQL</strong>,
+                        apoyándome en <strong>Git, GitHub y SCRUM</strong>.
+                    </p>
+
+                    <p class="cierre-quien-soy mb-0">
+                        Me destaco por mi <strong>comunicación efectiva, disposición para aprender, alto nivel de
+                            adaptabilidad, atención al detalle y escucha activa</strong> para aportar a equipos ágiles y
+                        asumir nuevos retos técnicos.
+                    </p>
                 </div>
             </div>
         </section>
+
         <section id="proyectos" class="seccion-proyectos py-5">
             <div class="container py-3">
                 <h2 class="titulo-proyectos text-center fw-bold mb-5">MIS PROYECTOS</h2>
 
-                <div id="carruselProyectos" class="carousel slide carrusel-proyectos mx-auto" data-bs-ride="false">
+                <div id="carouselProyectos" class="carousel slide mx-auto" data-bs-ride="false">
                     <div class="carousel-inner">
-
                         <div class="carousel-item active">
                             <div class="diapositiva-proyecto mx-auto">
-                                <div class="imagen-proyecto">
-                                    <img src="img/Planificador de tareas.png" alt="Vista previa del Planificador de Tareas"
-                                        class="img-fluid w-100 h-100 object-fit-contain">
-                                </div>
-                                <div class="enlaces-proyecto d-flex justify-content-center align-items-center gap-4">
-                                    <a href="https://jhonatanreyes276.github.io/Planificador-Tareas/" target="_blank"
-                                        rel="noopener noreferrer" class="icono-accion-proyecto"
-                                        aria-label="Abrir página del Planificador de Tareas" title="Ver página">
-                                        <i class="bi bi-link-45deg"></i>
-                                    </a>
-                                    <a href="https://github.com/JhonatanReyes276/Planificador-Tareas.git"
-                                        target="_blank" rel="noopener noreferrer" class="icono-accion-proyecto"
-                                        aria-label="Abrir repositorio de GitHub del Planificador de Tareas"
-                                        title="Ver en GitHub">
-                                        <i class="bi bi-github"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
+                                <h3 class="titulo-diapositiva-proyecto">Blank Space</h3>
 
-                        <div class="carousel-item">
-                            <div class="diapositiva-proyecto mx-auto">
-                                <div class="imagen-proyecto">
-                                    <img src="img/Blank Space.png" alt="Vista previa de Blank Space"
-                                        class="img-fluid w-100 h-100 object-fit-contain">
+                                <div class="previa-proyecto">
+                                    <img src="img/Blank Space.png" alt="Vista previa del proyecto Blank Space"
+                                        class="img-fluid">
                                 </div>
-                                <div class="enlaces-proyecto d-flex justify-content-center align-items-center gap-4">
+
+                                <div class="acciones-proyecto d-flex flex-wrap justify-content-center gap-3 mt-3">
                                     <a href="https://jhonatanreyes276.github.io/ProyectoFinal-Frontend/" target="_blank"
-                                        rel="noopener noreferrer" class="icono-accion-proyecto"
-                                        aria-label="Abrir página de Blank Space" title="Ver página">
-                                        <i class="bi bi-link-45deg"></i>
+                                        rel="noopener noreferrer" class="btn-proyecto btn-pagina">
+                                        <i class="bi bi-link-45deg" aria-hidden="true"></i>
+                                        <span>Ver página</span>
                                     </a>
+
                                     <a href="https://github.com/JhonatanReyes276/ProyectoFinal-Frontend.git"
-                                        target="_blank" rel="noopener noreferrer" class="icono-accion-proyecto"
-                                        aria-label="Abrir repositorio de GitHub de Blank Space" title="Ver en GitHub">
-                                        <i class="bi bi-github"></i>
+                                        target="_blank" rel="noopener noreferrer" class="btn-proyecto btn-github">
+                                        <i class="bi bi-github" aria-hidden="true"></i>
+                                        <span>Ver en GitHub</span>
                                     </a>
                                 </div>
                             </div>
@@ -135,37 +119,64 @@
 
                         <div class="carousel-item">
                             <div class="diapositiva-proyecto mx-auto">
-                                <div class="imagen-proyecto">
-                                    <img src="img/Dulce Capricho.png" alt="Vista previa de Dulce Capricho"
-                                        class="img-fluid w-100 h-100 object-fit-contain">
+                                <h3 class="titulo-diapositiva-proyecto">Plan A</h3>
+
+                                <div class="previa-proyecto">
+                                    <img src="img/Planificador de tareas.png"
+                                        alt="Vista previa del Planificador de Tareas" class="img-fluid">
                                 </div>
-                                <div class="enlaces-proyecto d-flex justify-content-center align-items-center gap-4">
-                                    <a href="https://nyckveramon-dotcom.github.io/Hackaton-Lading-Page/" target="_blank"
-                                        rel="noopener noreferrer" class="icono-accion-proyecto"
-                                        aria-label="Abrir página de Dulce Capricho" title="Ver página">
-                                        <i class="bi bi-link-45deg"></i>
+
+                                <div class="acciones-proyecto d-flex flex-wrap justify-content-center gap-3 mt-3">
+                                    <a href="https://jhonatanreyes276.github.io/Planificador-Tareas/" target="_blank"
+                                        rel="noopener noreferrer" class="btn-proyecto btn-pagina">
+                                        <i class="bi bi-link-45deg" aria-hidden="true"></i>
+                                        <span>Ver página</span>
                                     </a>
-                                    <a href="https://github.com/nyckveramon-dotcom/Hackaton-Lading-Page.git"
-                                        target="_blank" rel="noopener noreferrer" class="icono-accion-proyecto"
-                                        aria-label="Abrir repositorio de GitHub de Dulce Capricho"
-                                        title="Ver en GitHub">
-                                        <i class="bi bi-github"></i>
+
+                                    <a href="https://github.com/JhonatanReyes276/Planificador-Tareas.git"
+                                        target="_blank" rel="noopener noreferrer" class="btn-proyecto btn-github">
+                                        <i class="bi bi-github" aria-hidden="true"></i>
+                                        <span>Ver en GitHub</span>
                                     </a>
                                 </div>
                             </div>
                         </div>
+
+                        <div class="carousel-item">
+                            <div class="diapositiva-proyecto mx-auto">
+                                <h3 class="titulo-diapositiva-proyecto">Dulce Capricho</h3>
+
+                                <div class="previa-proyecto">
+                                    <img src="img/Dulce Capricho.png" alt="Vista previa del proyecto Dulce Capricho"
+                                        class="img-fluid">
+                                </div>
+
+                                <div class="acciones-proyecto d-flex flex-wrap justify-content-center gap-3 mt-3">
+                                    <a href="https://nyckveramon-dotcom.github.io/Hackaton-Lading-Page/" target="_blank"
+                                        rel="noopener noreferrer" class="btn-proyecto btn-pagina">
+                                        <i class="bi bi-link-45deg" aria-hidden="true"></i>
+                                        <span>Ver página</span>
+                                    </a>
+
+                                    <a href="https://github.com/nyckveramon-dotcom/Hackaton-Lading-Page.git"
+                                        target="_blank" rel="noopener noreferrer" class="btn-proyecto btn-github">
+                                        <i class="bi bi-github" aria-hidden="true"></i>
+                                        <span>Ver en GitHub</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
                     </div>
 
-                    <button class="carousel-control-prev control-proyecto" type="button"
-                        data-bs-target="#carruselProyectos" data-bs-slide="prev">
-                        <i class="bi bi-caret-left-fill" aria-hidden="true"></i>
-                        <span class="visually-hidden">Proyecto anterior</span>
+                    <button class="carousel-control-prev control-proyecto d-none d-sm-inline-flex" type="button"
+                        data-bs-target="#carouselProyectos" data-bs-slide="prev" aria-label="Proyecto anterior">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
                     </button>
 
-                    <button class="carousel-control-next control-proyecto" type="button"
-                        data-bs-target="#carruselProyectos" data-bs-slide="next">
-                        <i class="bi bi-caret-right-fill" aria-hidden="true"></i>
-                        <span class="visually-hidden">Siguiente proyecto</span>
+                    <button class="carousel-control-next control-proyecto d-none d-sm-inline-flex" type="button"
+                        data-bs-target="#carouselProyectos" data-bs-slide="next" aria-label="Siguiente proyecto">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
                     </button>
                 </div>
             </div>

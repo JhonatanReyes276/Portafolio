@@ -33,7 +33,8 @@ const habilidades = [
         nombre: "HTML",
         logo: "img/html.png",
         altLogo: "Logo de HTML",
-        escudo: "img/carta.png"
+        escudo: "img/carta.png",
+        escalaLogo: 2
     }
 ];
 
@@ -64,13 +65,15 @@ function renderizarHabilidades() {
         const carta = document.createElement("div");
         carta.className = "carta-habilidad";
 
+        const escalaLogo = skill.escalaLogo || 1;
+
         carta.innerHTML = `
-            <img src="${skill.escudo}" alt="Escudo base para ${skill.nombre}" class="escudo-base">
-            <div class="contenedor-logo-habilidad">
-                <img src="${skill.logo}" alt="${skill.altLogo}" class="logo-habilidad">
-            </div>
-            <span class="etiqueta-habilidad">${skill.nombre}</span>
-        `;
+    <img src="${skill.escudo}" alt="Escudo base para ${skill.nombre}" class="escudo-base">
+    <div class="contenedor-logo-habilidad">
+        <img src="${skill.logo}" alt="${skill.altLogo}" class="logo-habilidad" style="--escala-logo: ${escalaLogo};">
+    </div>
+    <span class="etiqueta-habilidad">${skill.nombre}</span>
+`;
 
         carta.addEventListener("mousemove", (evento) => {
             const rect = carta.getBoundingClientRect();
@@ -151,8 +154,6 @@ function renderizarFortalezas() {
                 <div class="bulbo-termometro" aria-hidden="true"></div>
             </div>
         </div>
-
-        <span class="valor-temperatura mt-2"><span class="contador-temp">0</span> / 100</span>
     </div>
 `;
 

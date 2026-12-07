@@ -39,7 +39,7 @@ const habilidades = [
 ];
 
 const fortalezas = [
-    { nombre: "Comunicación", nivel: 85 },
+    { nombre: "Comunicación", nivel: 88 },
     { nombre: "Compromiso", nivel: 95 },
     { nombre: "Trabajo en equipo", nivel: 90 },
     { nombre: "Adaptabilidad", nivel: 93 },
@@ -68,12 +68,12 @@ function renderizarHabilidades() {
         const escalaLogo = skill.escalaLogo || 1;
 
         carta.innerHTML = `
-    <img src="${skill.escudo}" alt="Escudo base para ${skill.nombre}" class="escudo-base">
-    <div class="contenedor-logo-habilidad">
+        <img src="${skill.escudo}" alt="Escudo base para ${skill.nombre}" class="escudo-base">
+        <div class="contenedor-logo-habilidad">
         <img src="${skill.logo}" alt="${skill.altLogo}" class="logo-habilidad" style="--escala-logo: ${escalaLogo};">
-    </div>
-    <span class="etiqueta-habilidad">${skill.nombre}</span>
-`;
+        </div>
+        <span class="etiqueta-habilidad">${skill.nombre}</span>
+        `;
 
         carta.addEventListener("mousemove", (evento) => {
             const rect = carta.getBoundingClientRect();
@@ -135,7 +135,7 @@ function renderizarFortalezas() {
         col.className = "col d-flex justify-content-center";
 
         col.innerHTML = `
-    <div class="tarjeta-fortaleza" data-nivel="${nivelSeguro}">
+        <div class="tarjeta-fortaleza" data-nivel="${nivelSeguro}">
         <h3 class="nombre-fortaleza">${item.nombre}</h3>
 
         <div class="termometro-wrapper">
@@ -154,8 +154,8 @@ function renderizarFortalezas() {
                 <div class="bulbo-termometro" aria-hidden="true"></div>
             </div>
         </div>
-    </div>
-`;
+        </div>
+        `;
 
         fragmento.appendChild(col);
     });

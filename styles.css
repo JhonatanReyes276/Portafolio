@@ -2,7 +2,6 @@
     --negro: #1A1A1A;
     --azul-principal: #1B4EA6;
     --blanco: #F3F6FF;
-    --azul-oscuro-hover: #143880;
     --borde-linea: rgba(255, 255, 255, 0.85);
     --font-firma: 'Ingrid Darling', sans-serif;
     --font-principal: 'Inter', sans-serif;
@@ -156,7 +155,6 @@ body {
     color: var(--blanco);
     font-size: clamp(1.2rem, 2vw, 1.6rem);
     padding: 0.55rem 3.5rem;
-    border: none;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
     transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
     display: inline-block;
@@ -164,8 +162,8 @@ body {
 
 .btn-conoceme:hover,
 .btn-conoceme:focus {
-    background-color: #ffffff;
-    color: var(--azul-oscuro-hover);
+    background-color: var(--blanco);
+    color: var(--azul-principal);
     transform: translateY(-3px);
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
 }
@@ -247,15 +245,20 @@ body {
 
 .previa-proyecto {
     width: 100%;
-    background-color: transparent;
-    border: 3px solid #555b64;
+    aspect-ratio: 16 / 9;
+    background-color: var(--blanco);
     overflow: hidden;
-    line-height: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .previa-proyecto img {
-    width: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
     height: auto;
+    object-fit: contain;
     display: block;
 }
 
@@ -353,7 +356,6 @@ body {
 
 .carta-habilidad {
     position: relative;
-    background-color: transparent;
     width: 100%;
     max-width: 175px;
     aspect-ratio: 3 / 4;
@@ -432,7 +434,7 @@ body {
     font-weight: 700;
     letter-spacing: 0.04em;
     text-transform: uppercase;
-    color: #ffffff;
+    color: var(--blanco);
     text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
     z-index: 2;
 }
@@ -478,8 +480,7 @@ body {
 }
 
 .tarjeta-fortaleza {
-    background-color: rgba(255, 255, 255, 0.96);
-    border: 1px solid rgba(255, 255, 255, 0.35);
+    background-color: var(--blanco);
     border-radius: 14px;
     padding: 1.35rem 1rem;
     width: 100%;
@@ -565,13 +566,6 @@ body {
     z-index: 2;
 }
 
-.valor-temperatura {
-    font-size: 1.15rem;
-    font-weight: 800;
-    color: #0f172a;
-    margin-bottom: 0.15rem;
-}
-
 .seccion-contacto {
     border-top: 1px solid var(--borde-linea);
 }
@@ -605,7 +599,6 @@ body {
 
 .boton-contacto:hover,
 .boton-contacto:focus-visible {
-    border-color: #ffffff;
     background-color: var(--blanco);
     color: var(--azul-principal);
     transform: translateY(-3px);
@@ -635,7 +628,7 @@ body {
 
 .volver-arriba:hover,
 .volver-arriba:focus-visible {
-    color: #ffffff;
+    color: var(--blanco);
     transform: translateY(-2px);
 }
 
@@ -643,7 +636,7 @@ body {
     width: 26px;
     height: 26px;
     border-radius: 50%;
-    background-color: #ffffff;
+    background-color: var(--blanco);
     color: var(--azul-principal);
     display: inline-flex;
     align-items: center;
